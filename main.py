@@ -1,9 +1,19 @@
 #!/usr/bin/env python3
 """Entry generator for the make.fun bounty "A Dog's One-Line Yelp Review".
 
-Writes exactly one line of text -- a one-star Yelp-style review of bath
-time, written from a dog's point of view -- to the output file, then prints
-how many characters were written.
+Design: bath time is the one dog complaint every owner recognises, so it
+needs no setup -- the review opens mid-grievance, in a dog's own voice, as
+if it had just been dragged to the tub. The smell punchline is the core of
+the joke because it inverts the human idea of "clean": for a dog, its smell
+is its identity, its signature, its finest work, so being washed is not
+hygiene but theft, and "I smelled like nothing for a week" lands as a real
+loss rather than a gag told about the dog. The 1-star rating is part of the
+joke too: Yelp's rating format turns a personal betrayal into a public
+verdict, as if the dog were warning other dogs away from a bad business,
+and the warm-water-and-rubber-duck lure makes the betrayal feel deliberate.
+
+Writes exactly one line of text to the output file, then prints how many
+characters were written.
 """
 
 import os
